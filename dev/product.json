@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "productName": "Wireless Bluetooth Headphones",
+    "salary": 89.99,
+    "description": "High-quality wireless headphones with noise cancellation and 30-hour battery life",
+    "category": "Electronics",
+    "quantity": 50
+  },
+  {
+    "id": 3,
+    "productName": "Cotton T-Shirt",
+    "salary": 19.99,
+    "description": "100% cotton comfortable t-shirt available in multiple colors",
+    "category": "Clothing",
+    "quantity": 100
+  }
+]
